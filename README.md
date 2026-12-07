@@ -6,6 +6,14 @@ Compressed video action recognition offers a promising alternative to raw video-
 
 压缩视频动作识别通过直接利用压缩流中的运动矢量、残差以及稀疏采样的 RGB 帧，为基于原始视频的方法提供了一种有前景的替代方案。这一范式极大地减少了全帧解码的需求，从而在实际场景中实现了高效推理。然而，现有方法往往忽视了压缩模态的异构性，依赖稠密 token 化和简单的融合策略，导致计算开销过大，且由于模态噪声和冗余而特征整合欠佳。为解决这些局限，我们提出了高效多模态压缩视觉 Transformer（EMM-CVT），一种双流架构，分别编码 RGB 和运动信息，并通过全局多模态融合（GMMF）模块实现全局跨模态交互。为进一步降低开销并提升表示质量，我们引入了两个轻量级模块：动态空间 Token 剪枝（DSTP），基于模态特定重要性选择性地移除冗余 token；局部跨模态增强（LCMA），通过引入轻量级跨模态上下文 token 来增强保留的 token。在 HMDB-51、UCF-101 和 Kinetics-400 上的大量实验表明，EMM-CVT 与现有压缩视频识别方法相比，实现了更优的精度-效率权衡和具有竞争力的性能。
 
+![Overview of the proposed EMM-CVT](overview.png)
+
+*Figure 1: Overview of the proposed EMM-CVT framework.*
+
+![Visualization of attention maps](visualization.png)
+
+*Figure 2: Visualization comparison with existing methods.*
+
 ## ⭐ Star
 
 **If you find this work useful for your research, please consider giving this repository a ⭐ star. Your support is greatly appreciated!**
@@ -27,4 +35,4 @@ keywords = {Action recognition, Compressed video, Vision transformer, Multi-Moda
 }
 ```
 
-This work has been published by Pattern Recognition (vol. 183, pp. 115181, 2027). [Click here](https://doi.org/10.1016/j.patcog.2026.115181) for our paper. Source code and data will be made available on request.
+This work has been published by Pattern Recognition (vol. 183, pp. 115181, 2027). Click [here](https://doi.org/10.1016/j.patcog.2026.115181) for our paper. Source code and data will be made available on request.
