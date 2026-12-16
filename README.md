@@ -1,5 +1,9 @@
 # EMM-CVT
 
+![Motivation: raw video vs. compressed-domain processing](motivation.gif)
+
+*Figure 1: Raw video (top) requires full decoding and dense processing, whereas compressed-domain recognition (bottom) directly exploits sparse RGB frames, motion vectors, and residuals, achieving far lower computational cost.*
+
 This is the source code for our paper: **EMM-CVT: An Efficient Multi-Modal Vision Transformer for compressed video action recognition**. A brief introduction of this work is as follows:
 
 Compressed video action recognition offers a promising alternative to raw video-based approaches by leveraging motion vectors, residuals, and sparsely sampled RGB frames directly from compressed streams. This paradigm greatly reduces the need for full-frame decoding, enabling efficient inference in practical settings. However, existing methods often overlook the heterogeneous nature of compressed modalities and rely on dense tokenization and naive fusion strategies, leading to excessive computational cost and suboptimal feature integration due to modality noise and redundancy. To address these limitations, we propose the Efficient Multi-Modal Compressed Vision Transformer (EMM-CVT), a dual-stream architecture that separately encodes RGB and motion information while enabling global cross-modal interaction via a Global Multi-Modal Fusion (GMMF) module. To further reduce overhead and enhance representation quality, we introduce two lightweight modules: Dynamic Spatial Token Pruning (DSTP), which selectively removes redundant tokens based on modality-specific importance, and Local Cross-Modal Augmentation (LCMA), which enhances the retained tokens by introducing lightweight cross-modal context tokens. Extensive experiments on HMDB-51, UCF-101, and Kinetics-400 demonstrate that EMM-CVT achieves a favorable accuracy-efficiency trade-off and competitive performance compared with existing compressed-video recognition methods.
@@ -8,11 +12,11 @@ Compressed video action recognition offers a promising alternative to raw video-
 
 ![Overview of the proposed EMM-CVT](overview.png)
 
-*Figure 1: Overview of the proposed EMM-CVT framework.*
+*Figure 2: Overview of the proposed EMM-CVT framework.*
 
 ![Visualization of attention maps](visualization.png)
 
-*Figure 2: Visualization comparison with existing methods.*
+*Figure 3: Visualization comparison with existing methods.*
 
 ## ⭐ Star
 
