@@ -1,5 +1,7 @@
 # EMM-CVT
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 ![Motivation: raw video vs. compressed-domain processing](motivation.gif)
 
 *Figure 1: Raw video (top) requires full decoding and dense processing, whereas compressed-domain recognition (bottom) directly exploits sparse RGB frames, motion vectors, and residuals, achieving far lower computational cost.*
